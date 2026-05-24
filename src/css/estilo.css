@@ -76,3 +76,72 @@ img {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
+
+/* =========================
+   4. HEADER
+========================= */
+
+header {
+  background-color: var(--fundo-card);
+  border-bottom: 1px solid var(--borda);
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.logo .fa-gamepad {
+  font-size: 1.8rem;
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.logo span {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+}
+
+.menu a {
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+.menu a:hover,
+.menu a.ativo {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.15), rgba(251, 146, 60, 0.15));
+  color: var(--laranja);
+}
+
+.btn-menu {
+  display: none;
+  background: var(--fundo-destaque);
+  border: 1px solid var(--borda);
+  color: var(--rosa);
+  font-size: 1.4rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
