@@ -268,3 +268,47 @@ section {
   color: var(--texto-suave);
   font-size: 0.95rem;
 }
+
+/* =========================
+   9. PRODUTOS
+========================= */
+
+.card-produto {
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  overflow: hidden;
+  display:flex;
+  flex-direction:column;
+  height: 100%;
+}
+
+.card-produto:hover {
+  border-color: var(--rosa-escuro);
+  box-shadow: 0 0 16px rgba(244, 114, 182, 0.2);
+}
+
+.card-produto .icone-area {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.12), var(--fundo-card));
+  text-align: center;
+}
+
+.icone-area img{
+  border-radius:10px;
+  width: 100%;
+  height:230px;
+  object-fit:cover;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-produto .info {
+  display:flex;
+  flex-direction:column;
+  padding: 18px;
+  flex:1;
+}
