@@ -448,3 +448,38 @@ section {
   margin-bottom: 18px;
   color: var(--texto-suave);
 }
+
+/* =========================
+   14. FORMULÁRIO
+========================= */
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background-color: var(--fundo-destaque);
+  color: var(--texto);
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--laranja);
+  box-shadow: 0 0 0 2px rgba(251, 146, 60, 0.2);
+}
+
+.campo textarea {
+  min-height: 120px;
+}
