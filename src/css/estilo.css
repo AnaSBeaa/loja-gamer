@@ -525,3 +525,22 @@ footer {
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 25px;
 }
+
+/* =========================
+   17. TOPO DAS PÁGINAS
+========================= */
+
+.topo-pagina {
+  padding: 40px 0 20px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(244, 114, 182, 0.15) 0%, rgba(251, 146, 60, 0.08) 40%, var(--fundo-escuro) 100%);
+}
+
+.topo-pagina h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.topo-pagina p {
+  color: var(--texto-suave);
+}
