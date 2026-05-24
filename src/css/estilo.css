@@ -1,9 +1,7 @@
-/* =========================
-   1. IMPORTS E VARIÁVEIS
-========================= */
-
+/* Font Awesome — única biblioteca de ícones */
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css");
 @import url("../src/css/base.css");
+
 
 :root {
   --fundo-escuro: #0b0f1a;
@@ -21,10 +19,7 @@
   --borda: rgba(244, 114, 182, 0.25);
 }
 
-/* =========================
-   2. RESET E BASE
-========================= */
-
+/* Reset básico */
 * {
   margin: 0;
   padding: 0;
@@ -57,10 +52,7 @@ img {
   margin: 0 auto;
 }
 
-/* =========================
-   3. ÍCONES
-========================= */
-
+/* Ícones */
 .icone {
   background: var(--gradiente);
   -webkit-background-clip: text;
@@ -77,10 +69,7 @@ img {
   -webkit-text-fill-color: transparent;
 }
 
-/* =========================
-   4. HEADER
-========================= */
-
+/* Cabeçalho */
 header {
   background-color: var(--fundo-card);
   border-bottom: 1px solid var(--borda);
@@ -146,10 +135,7 @@ header .container {
   cursor: pointer;
 }
 
-/* =========================
-   5. HERO
-========================= */
-
+/* Hero (página inicial) */
 .hero {
   padding: 60px 0;
   text-align: center;
@@ -177,10 +163,6 @@ header .container {
 .hero .fa-bolt {
   color: var(--rosa);
 }
-
-/* =========================
-   6. BOTÕES
-========================= */
 
 .botoes {
   display: flex;
@@ -213,10 +195,7 @@ header .container {
   color: var(--laranja);
 }
 
-/* =========================
-   7. TÍTULOS E SEÇÕES
-========================= */
-
+/* Títulos de seção */
 .titulo-secao {
   background: var(--gradiente);
   -webkit-background-clip: text;
@@ -235,10 +214,7 @@ section {
   padding: 50px 0;
 }
 
-/* =========================
-   8. CARDS GERAIS
-========================= */
-
+/* Cards */
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -269,9 +245,6 @@ section {
   font-size: 0.95rem;
 }
 
-/* =========================
-   9. PRODUTOS
-========================= */
 
 .card-produto {
   background-color: var(--fundo-card);
@@ -290,6 +263,7 @@ section {
 
 .card-produto .icone-area {
   background: linear-gradient(135deg, rgba(244, 114, 182, 0.12), var(--fundo-card));
+
   text-align: center;
 }
 
@@ -312,10 +286,6 @@ section {
   padding: 18px;
   flex:1;
 }
-
-/* =========================
-   10. BOTÃO E PREÇO
-========================= */
 
 .info button {
   background-color: var(--laranja);
@@ -360,10 +330,33 @@ section {
   font-size: 0.9rem;
 }
 
-/* =========================
-   11. PROMOÇÕES
-========================= */
+/* Tabela */
 
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--fundo-destaque);
+}
+
+th {
+  background: linear-gradient(135deg, var(--fundo-destaque), rgba(244, 114, 182, 0.08));
+  color: var(--laranja);
+}
+
+.promocao {
+  color: var(--verde);
+  font-weight: bold;
+}
+
+/* Promoções */
 .promos {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -396,10 +389,7 @@ section {
   margin-bottom: 8px;
 }
 
-/* =========================
-   12. SOBRE
-========================= */
-
+/* Sobre */
 .sobre-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -424,10 +414,7 @@ section {
   color: var(--laranja);
 }
 
-/* =========================
-   13. CONTATO
-========================= */
-
+/* Contato */
 .contato-grid {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
@@ -448,10 +435,6 @@ section {
   margin-bottom: 18px;
   color: var(--texto-suave);
 }
-
-/* =========================
-   14. FORMULÁRIO
-========================= */
 
 .campo {
   margin-bottom: 15px;
@@ -484,10 +467,6 @@ section {
   min-height: 120px;
 }
 
-/* =========================
-   15. MENSAGENS
-========================= */
-
 .mensagem-form {
   margin-top: 12px;
   padding: 10px;
@@ -509,10 +488,35 @@ section {
   border: 1px solid var(--rosa);
 }
 
-/* =========================
-   16. FOOTER
-========================= */
+.formulario button{
+  border-color: var(--fundo-escuro);
+}
 
+/* Redes sociais */
+.redes {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.redes a {
+  width: 40px;
+  height: 40px;
+  background-color: var(--fundo-destaque);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.redes a:hover {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.2), rgba(251, 146, 60, 0.2));
+  color: var(--laranja);
+}
+
+/* Rodapé */
 footer {
   background-color: var(--fundo-card);
   border-top: 1px solid var(--borda);
@@ -526,10 +530,39 @@ footer {
   gap: 25px;
 }
 
-/* =========================
-   17. TOPO DAS PÁGINAS
-========================= */
+footer h3 {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
 
+footer p,
+footer li {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.footer-top li a:hover {
+  color: var(--laranja);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid var(--fundo-destaque);
+  color: var(--texto-suave);
+}
+
+.footer-bottom span {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Página interna — topo */
 .topo-pagina {
   padding: 40px 0 20px;
   text-align: center;
@@ -541,14 +574,19 @@ footer {
   margin-bottom: 10px;
 }
 
+.topo-pagina h1 .fa-solid,
+.topo-pagina h1 .fa-brands {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 .topo-pagina p {
   color: var(--texto-suave);
 }
 
-/* =========================
-   18. RESPONSIVIDADE
-========================= */
-
+/* Celular */
 @media (max-width: 768px) {
   .btn-menu {
     display: block;
