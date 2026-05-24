@@ -312,3 +312,50 @@ section {
   padding: 18px;
   flex:1;
 }
+
+/* =========================
+   10. BOTÃO E PREÇO
+========================= */
+
+.info button {
+  background-color: var(--laranja);
+  border-radius:10px;
+  border:none;
+  width:100%;
+  padding:10px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.info button:hover {
+  background-color: var(--rosa-escuro); 
+  cursor:pointer;
+}
+
+.etiqueta {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.3), rgba(251, 146, 60, 0.25));
+  color: var(--laranja);
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  width:50px;
+  text-align: center;
+}
+
+.preco {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: auto;
+}
+
+.preco-antigo {
+  color: var(--texto-suave);
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
