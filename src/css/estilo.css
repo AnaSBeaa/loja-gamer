@@ -508,3 +508,20 @@ section {
   color: var(--laranja);
   border: 1px solid var(--rosa);
 }
+
+/* =========================
+   16. FOOTER
+========================= */
+
+footer {
+  background-color: var(--fundo-card);
+  border-top: 1px solid var(--borda);
+  margin-top: 40px;
+}
+
+.footer-top {
+  padding: 40px 0 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
