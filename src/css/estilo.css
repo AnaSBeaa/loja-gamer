@@ -423,3 +423,28 @@ section {
 .lista-anos strong {
   color: var(--laranja);
 }
+
+/* =========================
+   13. CONTATO
+========================= */
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 25px;
+}
+
+.box-info,
+.formulario {
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.box-info li {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: var(--texto-suave);
+}
