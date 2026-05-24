@@ -483,3 +483,28 @@ section {
 .campo textarea {
   min-height: 120px;
 }
+
+/* =========================
+   15. MENSAGENS
+========================= */
+
+.mensagem-form {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  display: none;
+}
+
+.mensagem-form.ok {
+  display: block;
+  background-color: rgba(16, 185, 129, 0.2);
+  color: var(--verde);
+  border: 1px solid var(--verde);
+}
+
+.mensagem-form.erro {
+  display: block;
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.2), rgba(251, 146, 60, 0.15));
+  color: var(--laranja);
+  border: 1px solid var(--rosa);
+}
