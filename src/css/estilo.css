@@ -177,3 +177,38 @@ header .container {
 .hero .fa-bolt {
   color: var(--rosa);
 }
+
+/* =========================
+   6. BOTÕES
+========================= */
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-principal {
+  background: var(--gradiente);
+  color: var(--fundo-escuro);
+  box-shadow: 0 4px 20px rgba(251, 146, 60, 0.35);
+}
+
+.btn-secundario {
+  border: 2px solid var(--rosa);
+  color: var(--rosa);
+}
+
+.btn-secundario:hover {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.12), rgba(251, 146, 60, 0.12));
+  border-color: var(--laranja);
+  color: var(--laranja);
+}
