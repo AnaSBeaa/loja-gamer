@@ -212,3 +212,25 @@ header .container {
   border-color: var(--laranja);
   color: var(--laranja);
 }
+
+/* =========================
+   7. TÍTULOS E SEÇÕES
+========================= */
+
+.titulo-secao {
+  background: var(--gradiente);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: var(--texto-suave);
+  margin-bottom: 30px;
+}
+
+section {
+  padding: 50px 0;
+}
