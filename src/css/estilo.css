@@ -544,3 +544,38 @@ footer {
 .topo-pagina p {
   color: var(--texto-suave);
 }
+
+/* =========================
+   18. RESPONSIVIDADE
+========================= */
+
+@media (max-width: 768px) {
+  .btn-menu {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: var(--fundo-card);
+    border-bottom: 1px solid var(--borda);
+    padding: 15px;
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .sobre-grid,
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.6rem;
+  }
+}
